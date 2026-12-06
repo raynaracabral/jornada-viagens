@@ -37,17 +37,16 @@
   color: inherit;
 }
 .categories-list article img {
-  width: 64px;
-  height: auto;
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
 }
 @media screen and (min-width: 768px) {
   .categories {
     margin: 24px 60px 52px;
   }
 }
-@media screen and (min-width: 768px)
-  and (orientation: landscape) {
-
+@media screen and (min-width: 768px) and (orientation: landscape) {
   .categories-list {
     flex-direction: row;
     flex-wrap: wrap;
@@ -66,12 +65,12 @@
   .categories-list {
     flex-direction: row;
     flex-wrap: wrap;
-    max-width: 864px;
+    max-width: 1440px;
     margin: 32px auto 0;
   }
 
   .categories-list article {
-    flex-basis: calc((100% - 24px) / 2);
+    flex-basis: calc((100% - 72px) / 4);
   }
 
   .categories-list article img {
