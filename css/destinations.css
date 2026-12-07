@@ -1,0 +1,8 @@
+.popular-destinations .section-title hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--button-secondary-color);
+  border: none;
+  margin: 16px auto 0;
+  
+}
