@@ -1,8 +1,23 @@
-.popular-destinations .section-title hr {
-  width: 180px;
-  height: 4px;
-  background-color: var(--button-secondary-color);
-  border: none;
-  margin: 16px auto 0;
-  
+.destinations{
+    width: 312px;
+    margin: 0 auto;
+
+}
+@media screen and (min-width: 768px) {
+    .destinations{
+        width: 648px;
+        margin: 0 auto;
+    }
+}
+@media screen and (min-width: 1024px) {
+    .destinations{
+        width: 980px;
+        margin: 0 auto;
+    }
+}
+@media screen and (min-width: 1440px) {
+    .destinations{
+        width: 1200px;
+        margin: 0 auto;
+    }
 }
