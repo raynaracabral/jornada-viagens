@@ -1,23 +1,80 @@
-.destinations{
-    width: 312px;
-    margin: 0 auto;
-
+.destinations {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 88px;
 }
+.destinations-items {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+.destinations .item {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+  color: var(--text-primary-color);
+}
+.destinations .item-img {
+  height: 288px;
+}
+.destinations .item.tokyo .item-img {
+  background: url("../img/tokyo-mobile.jpg") no-repeat center;
+  background-size: cover;
+}
+.destinations .item.osaka .item-img {
+  background: url("../img/osaka-mobile.jpg") no-repeat center;
+  background-size: cover;
+}
+.destinations .item h3 {
+  font-size: 32px;
+  font-weight: var(--title-weight);
+}
+.destinations .item p {
+  font-size: 15px;
+  line-height: 1.5;
+}
+.destinations .item footer {
+  margin-top: auto;
+}
+
 @media screen and (min-width: 768px) {
-    .destinations{
-        width: 648px;
-        margin: 0 auto;
+  @media screen and (min-width: 1024px) {
+    .destinations {
+      padding: 48px 88px 88px;
     }
+  }
+  .destinations-items {
+    flex-direction: row;
+    gap: 24px;
+  }
+  .destinations .item {
+    flex: 1;
+  }
+  .destinations .button {
+    min-width: 0;
+    width: 280px;
+  }
+  .destinations .item.tokyo .item-img {
+    background: url("../img/tokyo-tablet-desktop.jpg") no-repeat center;
+  }
+  .destinations .item.osaka .item-img {
+    background: url("../img/osaka-tablet-desktop.jpg") no-repeat center;
+  }
 }
 @media screen and (min-width: 1024px) {
-    .destinations{
-        width: 980px;
-        margin: 0 auto;
-    }
+  .destinations .item-img {
+    height: 308px;
+  }
+  .destinations .item.tokyo .item-img {
+    background: url("../img/tokyo-tablet-desktop.jpg") no-repeat center;
+  }
+  .destinations .item.osaka .item-img {
+    background: url("../img/osaka-tablet-desktop.jpg") no-repeat center;
+  }
 }
 @media screen and (min-width: 1440px) {
-    .destinations{
-        width: 1200px;
-        margin: 0 auto;
-    }
+  .destinations .item-img {
+    height: 360px;
+  }
 }

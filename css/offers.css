@@ -27,8 +27,7 @@
   justify-content: space-between;
 }
 .card header {
-  display: block;
-  position: relative;
+  margin-bottom: 24px;
 }
 .card header p {
   font-size: 15px;
