@@ -41,7 +41,7 @@ body {
 }
 .section-title {
   width: 280px;
-  margin: 0 auto;
+  margin: 0 auto 32px;
 }
 .section-title h2 {
   font-size: 28px;
@@ -56,16 +56,17 @@ body {
   margin: 16px auto 32px;
 }
 .button {
-  width: 100%;
+  min-width: 100%;
   max-width: 280px;
   height: 64px;
   color: var(--text-secondary-color);
-  font-weight: var(--tittle-weight);
+  font-weight: var(--title-weight);
   font-size: 20px;
   background-color: var(--button-secondary-color);
   border-radius: 16px;
   display: inline-block;
   text-decoration: none;
+  text-align: center;
   line-height: 64px;
 }
 .card header {
@@ -82,6 +83,7 @@ body {
   }
   .section-title {
   width: 100%;
+  margin: 0 auto 32px;
   }
   .section-title h2 {
     font-size: 32px;

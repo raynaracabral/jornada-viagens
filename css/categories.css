@@ -5,23 +5,13 @@
   border: none;
   margin: 16px auto 0;
 }
-.categories {
-  margin: 24px 24px 52px;
-  text-align: center;
-  margin-bottom: 80px;
-
-}
-
-.categories h2 {
-  font-size: 32px;
-}
 
 .categories-list {
   display: flex;
   flex-direction: column;
   gap: 24px;
   max-width: 280px;
-  margin: 32px auto 0;
+  margin: 0 auto 32px;
 }
 .categories-list article {
   background-color: #f5f5f5;
