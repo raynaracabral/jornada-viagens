@@ -26,16 +26,6 @@
 .card header {
   margin-bottom: 24px;
 }
-.card header p {
-  font-size: 15px;
-  font-weight: var(--text-weight);
-}
-
-.card header h3 {
-  font-size: 32px;
-  font-weight: var(--title-weight);
-  margin: 8px 0px 0px;
-}
 .card header span {
   font-size: 34px;
   margin-top: 16px;
