@@ -1,0 +1,147 @@
+.payments {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 88px;
+}
+
+.payments .text-content {
+  text-align: center;
+  padding: 0 24px;
+}
+
+.payments .image-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  height: 460px;
+  margin-top: 24px;
+}
+
+.payments .image-gallery .image.bag {
+  background: url(../img/image-bag.jpg) no-repeat;
+  background-size: cover;
+}
+
+.payments .image-gallery .image.passport {
+  background: url(../img/image-passport.jpg) no-repeat;
+  background-size: cover;
+}
+
+.payments .image-gallery .image.persons {
+  background: url(../img/image-persons.jpg) no-repeat;
+  background-size: cover;
+}
+
+.payments .image-gallery .image.colspan-2 {
+  grid-column: span 2;
+}
+
+@media screen and (min-width:768px) {
+  .payments .image-gallery .image.first {
+    background: url(../img/gallery1-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+  .payments .image-gallery .image.second {
+    background: url(../img/gallery2-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+  .payments .image-gallery .image.third {
+    background: url(../img/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .payments .content-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .payments .text-content {
+    width: 30%;
+    text-align: left;
+    padding: 0;
+  }
+
+  .payments .image-gallery {
+    width: 70%;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .payments .text-content {
+    width: 360px;
+  }
+
+  .payments .image-gallery {
+    width: 790px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+.payments .image.gallery {
+
+}
+.payments .image.gallery .img-bag {
+  background: url("../img/image-bag.jpg") no-repeat;
+  background-position: center;
+}
+.payments .image.gallery .img-passport {
+  background: url("../img/image-passport.jpg") no-repeat center;
+}
+.payments .image.gallery .img-persons {
+  background: url("../img/image-persons.jpg") no-repeat center;
+}*/

@@ -26,14 +26,6 @@
   background: url("../img/osaka-mobile.jpg") no-repeat center;
   background-size: cover;
 }
-.destinations .item h3 {
-  font-size: 32px;
-  font-weight: var(--title-weight);
-}
-.destinations .item p {
-  font-size: 15px;
-  line-height: 1.5;
-}
 .destinations .item footer {
   margin-top: auto;
 }
