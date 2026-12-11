@@ -1,0 +1,40 @@
+.testimonial {
+  margin: 0 auto;
+  width: 366px;
+  height: 200px;
+}
+.testimonial-container {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.testimonial-container footer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.testimonial-container .rating {
+  color: var(--button-secondary-color);
+}
+.testimonial-container footer img {
+  width: 86px;
+  height: 86px;
+}
+@media screen and (min-width: 768px) {
+    .testimonial {
+    width: 648px;
+    height: 200px;
+  }
+  .testimonial-container {
+    flex-direction: row;
+  }
+}
+@media screen and (min-width: 1024px) {
+  .testimonial {
+    width: 1110px;
+    height: 200px;
+  }
+  .testimonial-container {
+    flex-direction: row;
+  }
+}
