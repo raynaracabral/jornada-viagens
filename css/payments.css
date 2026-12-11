@@ -71,7 +71,7 @@
   .payments .image-gallery {
     width: 70%;
   }
-
+}
 @media screen and (min-width: 1440px) {
   .payments .text-content {
     width: 360px;
