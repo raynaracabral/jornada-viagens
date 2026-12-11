@@ -36,7 +36,7 @@
   grid-column: span 2;
 }
 
-@media screen and (min-width:768px) {
+@media screen and (min-width: 768px) {
   .payments .image-gallery .image.first {
     background: url(../img/gallery1-tablet.png) no-repeat;
     background-size: cover;
@@ -71,7 +71,6 @@
   .payments .image-gallery {
     width: 70%;
   }
-}
 
 @media screen and (min-width: 1440px) {
   .payments .text-content {
@@ -82,66 +81,3 @@
     width: 790px;
   }
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-/*
-.payments .image.gallery {
-
-}
-.payments .image.gallery .img-bag {
-  background: url("../img/image-bag.jpg") no-repeat;
-  background-position: center;
-}
-.payments .image.gallery .img-passport {
-  background: url("../img/image-passport.jpg") no-repeat center;
-}
-.payments .image.gallery .img-persons {
-  background: url("../img/image-persons.jpg") no-repeat center;
-}*/
