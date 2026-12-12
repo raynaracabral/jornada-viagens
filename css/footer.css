@@ -37,7 +37,7 @@
     margin-top: 32px;
   }
 }
-@media screen and (min-width: 1440px) {
+@media screen and (min-width: 1024px) {
   .main-footer {
     flex-direction: row;
     padding: 52px 120px;
