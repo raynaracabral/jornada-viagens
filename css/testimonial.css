@@ -1,7 +1,7 @@
 .testimonial {
   margin: 0 auto;
   width: 366px;
-  height: 200px;
+  margin-top: 32px;
 }
 .testimonial-container {
   display: flex;
@@ -23,7 +23,6 @@
 @media screen and (min-width: 768px) {
     .testimonial {
     width: 648px;
-    height: 200px;
   }
   .testimonial-container {
     flex-direction: row;
@@ -32,7 +31,6 @@
 @media screen and (min-width: 1024px) {
   .testimonial {
     width: 1110px;
-    height: 200px;
   }
   .testimonial-container {
     flex-direction: row;
