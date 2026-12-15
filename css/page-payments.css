@@ -1,0 +1,92 @@
+.pacotes-title span {
+  font-size: 34px;
+  margin-top: 16px;
+  display: block;
+}
+.page-payments {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 88px;
+}
+
+.page-payments .text-content {
+  text-align: left;
+  padding: 0 24px;
+}
+
+.page-payments .image-gallery-page {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  height: 460px;
+  margin-top: 24px;
+}
+
+.page-payments .image-gallery-page .image.japan-1 {
+  background: url(../img/image-japan-1.jpg) no-repeat;
+  background-size: cover;
+}
+
+.page-payments .image-gallery-page .image.japan-2 {
+  background: url(../img/image-japan-2.jpg) no-repeat;
+  background-size: cover;
+}
+
+.page-payments .image-gallery-page .image.japan-3 {
+  background: url(../img/image-japan-3.jpg) no-repeat;
+  background-size: cover;
+}
+
+.page-payments .image-gallery-page .image.colspan-2 {
+  grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+  .page-payments .text-content {
+    text-align: left;
+    padding: 0 24px;
+  }
+  .page-payments .image-gallery-page .image.first {
+    background: url(../img/gallery1-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+  .page-payments .image-gallery-page .image.second {
+    background: url(../img/-.image-gallery-page2-tablet.png) no-repeat;
+    background-size: cover;
+  }
+
+  .page-payments .image-gallery-page .image.third {
+    background: url(../img/gallery3-tablet.png) no-repeat;
+    background-size: cover;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .page-payments .content-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .page-payments .text-content {
+    width: 30%;
+    text-align: left;
+    padding: 0;
+  }
+
+  .page-payments .image-gallery-page {
+    width: 70%;
+  }
+}
+@media screen and (min-width: 1440px) {
+  .page-payments .text-content {
+    width: 360px;
+  }
+
+  .page-payments .image-gallery-page {
+    width: 790px;
+  }
+}

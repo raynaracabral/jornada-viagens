@@ -11,7 +11,7 @@
 
 .pacotes-title {
   text-align: left;
-  padding: 32px 24px;
+  padding: 10px 20px;
   font-family: Montserrat, sans-serif;
 }
 
@@ -42,7 +42,7 @@
 
   .pacotes-title {
     max-width: 680px;
-    padding: 48px 120px;
+    padding: 10px 100px;
   }
 
   .pacotes-title h2 {
@@ -63,7 +63,7 @@
     width: 100%;
     max-width: 1200px;
     margin: 0 auto;
-    padding: 48px 24px;
+    padding: 10px 24px;
   }
 
   .pacotes-title h2 {
