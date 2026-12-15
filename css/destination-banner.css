@@ -1,25 +1,81 @@
-.pacotes-header {
-  background-color: var(--background-secondary-color);
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  padding: 38px 48px;
-  position: relative;
-}
-.destination-banner .banner-img {
-  background-image: url("../img/banner-japan.webp");
+.destination-banner {
+  background-image: url("../img/banner-japan.png");
   background-size: cover;
   background-position: center;
-  height: 400px;
+  background-repeat: no-repeat;
+  min-height: 400px;
+  margin-bottom: 38px;
+  display: flex;
+  align-items: center;
 }
-/*@media screen and (min-width: 768px) {
-  .destination-banner .banner-img {
-    background-image: url("../img/banner-japan.webp");
+
+.pacotes-title {
+  text-align: left;
+  padding: 32px 24px;
+  font-family: Montserrat, sans-serif;
+}
+
+.pacotes-title h2 {
+  color: var(--text-secondary-color);
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.pacotes-title hr {
+  width: 180px;
+  height: 4px;
+  background-color: var(--button-secondary-color);
+  border: none;
+  margin: 16px 0 32px;
+}
+
+.pacotes-title p {
+  color: var(--text-secondary-color);
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+@media screen and (min-width: 768px) {
+  .destination-banner {
+    min-height: 620px;
   }
-}*/
+
+  .pacotes-title {
+    max-width: 680px;
+    padding: 48px 120px;
+  }
+
+  .pacotes-title h2 {
+    font-size: 40px;
+  }
+
+  .pacotes-title p {
+    font-size: 24px;
+  }
+}
 @media screen and (min-width: 1024px) {
-  .destination-banner .banner-img {
-    background-image: url("../img/banner-japan-desktop.webp");
+  .destination-banner {
+    background-image: url("../img/banner-japan-desktop.png");
+    min-height: 620px;
+  }
+
+  .pacotes-title {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 48px 24px;
+  }
+
+  .pacotes-title h2 {
+    font-size: 48px;
+  }
+
+  .pacotes-title p {
+    max-width: 560px;
+    font-size: 32px;
+  }
+  .list-links a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 6px;
   }
 }
