@@ -1,16 +1,28 @@
-.hero .hero-img, .bottom-hero .hero-img {
+.hero .hero-img,
+.bottom-hero .hero-img {
   height: 400px;
   width: 100%;
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
 }
-.hero.hero-img {
-background: url("../img/hero-mobile.png");
+.hero .hero-img {
+  background: url("../img/hero-mobile.png") no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.bottom-hero {
+  width: 100%;
+  margin: 0;
+  padding: 0;
 }
 .bottom-hero .hero-img {
-  background: url("../img/bottom-hero-mobile.jpg") no-repeat;
+  width: 100%;
+  height: 400px;
+  background-image: url("../img/bottom-hero-mobile.jpg");
+  background-repeat: no-repeat;
   background-size: cover;
+  background-position: center;
 }
 .hero h2 {
   padding: 24px 40px;
@@ -26,11 +38,22 @@ background: url("../img/hero-mobile.png");
     background-size: cover;
     background-position: center;
   }
-  .bottom-hero .hero-img {
-    height: 620px;
-    background: url("../img/bottom-hero-tablet.jpg") no-repeat;
-
+  .bottom-hero {
+    width: 100%;
+    margin: 0;
+    padding: 0;
   }
+
+  .bottom-hero .hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 768 / 620;
+    background-image: url("../img/bottom-hero-tablet.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
   .hero h2 {
     padding: 32px 48px;
     font-size: 22px;
