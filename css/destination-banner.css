@@ -1,0 +1,15 @@
+.pacotes-header {
+  background-color: var(--background-secondary-color);
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 38px 48px;
+  position: relative;
+}
+.destination-banner .banner-img {
+  background-image: url("../img/banner-japan.webp");
+  background-size: cover;
+  background-position: center;
+  height: 400px;
+}

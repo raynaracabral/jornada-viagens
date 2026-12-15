@@ -56,7 +56,7 @@
 
   .categories-list {
     flex-direction: row;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     max-width: 1440px;
     margin: 32px auto 0;
   }
