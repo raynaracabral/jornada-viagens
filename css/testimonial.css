@@ -20,9 +20,12 @@
 .testimonial-container footer img {
   width: 86px;
   height: 86px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
 }
 @media screen and (min-width: 768px) {
-    .testimonial {
+  .testimonial {
     width: 648px;
     margin-bottom: 48px;
   }
@@ -32,8 +35,10 @@
 }
 @media screen and (min-width: 1024px) {
   .testimonial {
-    margin-bottom: 64px;
-    width: 1110px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 32px auto 48px;
+    padding: 0 48px;
   }
   .testimonial-container {
     flex-direction: row;
