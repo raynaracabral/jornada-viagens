@@ -57,15 +57,40 @@
 }
 .payments .image-gallery.blog-2 {
   display: flex;
+  flex-direction: column;
   width: 100%;
   height: 300px;
   margin-top: 24px;
+}
+.payments--blog .content-container--accommodation {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.payments--blog .content-container--accommodation .text-content {
+  width: 100%;
+}
+
+.payments--blog .image-gallery.blog-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  height: 300px;
+  margin-top: 0;
 }
 .payments .image-gallery .image.japan-2 {
   background-image: url(../img/image-japan-2.jpg);
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
+  width: 100%;
+  height: 100%;
+}
+.payments--blog figcaption {
+  font-size: 12px;
+  text-align: left;
 }
 @media screen and (min-width: 768px) {
   .payments .image-gallery .image.first {
@@ -82,7 +107,10 @@
     background: url(../img/gallery3-tablet.png) no-repeat;
     background-size: cover;
   }
-  .payments--blog .content-container {
+  .payments--blog
+    .content-container:not(.content-container--accommodation):not(
+      .content-container--article
+    ) {
     display: flex;
     flex-direction: row;
     align-items: flex-start;
@@ -105,7 +133,10 @@
 }
 
 @media screen and (min-width: 1024px) {
-  .payments .content-container {
+  .payments
+    .content-container:not(.content-container--accommodation):not(
+      .content-container--article
+    ) {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -125,6 +156,12 @@
   .payments--blog .image-gallery.blog {
     height: 300px;
   }
+  .payments--blog .content-container--article .text-content {
+    width: 100%;
+    max-width: 960px;
+    margin: 0 auto;
+    text-align: left;
+  }
 }
 @media screen and (min-width: 1440px) {
   .payments .text-content {
@@ -134,4 +171,19 @@
   .payments .image-gallery {
     width: 790px;
   }
+}
+.payments--blog .content-container--article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  gap: 24px;
+  margin: 32px auto 0;
+}
+
+.payments--blog .content-container--article .text-content {
+  flex: none;
+  width: 100%;
+  padding: 0;
+  text-align: left;
 }

@@ -29,7 +29,14 @@
 .destinations .item footer {
   margin-top: auto;
 }
-
+.destinations .item.hiroshima .item-img {
+  background: url("../img/hiroshima-mobile.jpg") no-repeat center;
+  background-size: cover;
+}
+.destinations .item.kyoto .item-img {
+  background: url("../img/kyoto-mobile.jpg") no-repeat center;
+  background-size: cover;
+}
 @media screen and (min-width: 768px) {
   @media screen and (min-width: 1024px) {
     .destinations {
@@ -54,9 +61,19 @@
   .destinations .item.osaka .item-img {
     background: url("../img/osaka-tablet-desktop.jpg") no-repeat center;
   }
+  .destinations--blog .destinations-items {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .destinations--blog .item {
+    width: 100%;
+    flex: none;
+  }
 }
 @media screen and (min-width: 1024px) {
-    .destinations .item {
+  .destinations .item {
     text-align: left;
   }
   .destinations .item-img {
