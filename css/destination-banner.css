@@ -1,5 +1,4 @@
-.destination-banner {
-  background-image: url("../img/banner-japan.png");
+.destination-banner, .destination-banner.blog {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -8,7 +7,12 @@
   display: flex;
   align-items: center;
 }
-
+.destination-banner {
+  background-image: url("../img/banner-japan.png");
+}
+.destination-banner.blog {
+  background-image: url(../img/hero-blog.webp);
+}
 .pacotes-title {
   text-align: left;
   padding: 10px 20px;
@@ -58,7 +62,9 @@
     background-image: url("../img/banner-japan-desktop.png");
     min-height: 620px;
   }
-
+  .destination-banner.blog {
+  background-image: url(../img/hero-blog-desktop.webp);
+}
   .pacotes-title {
     width: 100%;
     max-width: 1200px;
