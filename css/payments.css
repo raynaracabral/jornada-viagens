@@ -35,7 +35,25 @@
 .payments .image-gallery .image.colspan-2 {
   grid-column: span 2;
 }
+.payments .image-gallery.blog {
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  height: 300px;
+  margin-top: 24px;
+}
 
+.payments--blog .text-content {
+  text-align: left;
+  padding: 0;
+}
+
+.payments .image-gallery .image.japan {
+  background-image: url(../img/image-japan-1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 @media screen and (min-width: 768px) {
   .payments .image-gallery .image.first {
     background: url(../img/gallery1-tablet.png) no-repeat;
@@ -50,6 +68,26 @@
   .payments .image-gallery .image.third {
     background: url(../img/gallery3-tablet.png) no-repeat;
     background-size: cover;
+  }
+  .payments--blog .content-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  .payments--blog .text-content {
+    flex: 1;
+    width: auto;
+    text-align: left;
+    padding: 0;
+  }
+
+  .payments--blog .image-gallery.blog {
+    width: 48%;
+    height: 360px;
+    margin-top: 0;
   }
 }
 
@@ -70,6 +108,9 @@
 
   .payments .image-gallery {
     width: 70%;
+  }
+  .payments--blog .image-gallery.blog {
+    height: 300px;
   }
 }
 @media screen and (min-width: 1440px) {
