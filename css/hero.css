@@ -27,6 +27,9 @@
 .bottom-hero--packages .hero-img {
   background-image: url("../img/bottom-hero-japan.webp");
 }
+.hero .hero-blog {
+  background-image: url(../img/hero-blog.webp);
+}
 .hero h2 {
   padding: 24px 40px;
   font-size: 20px;
